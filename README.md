@@ -1,6 +1,6 @@
 # lemon-paperplane-plugin-git
 
-Lemon Paperplane（柠檬纸飞机）的 Git 版本控制插件。用系统 `git` 命令行实现 SDK `vcs.go` 里的全部 `VCSOp*` 操作，
+LemonPaperplane（LemonPaperplane）的 Git 版本控制插件。用系统 `git` 命令行实现 SDK `vcs.go` 里的全部 `VCSOp*` 操作，
 并贡献远程、标签、子模块、工作树、Git 设置五个低频页面（`vcs.tab`）与若干动作。变更/提交、差异、日志图、分支这些高频界面
 由三端原生界面直接调用 `vcs/call`。
 

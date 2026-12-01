@@ -1,4 +1,4 @@
-// paperplane-plugin-git 是 Lemon Paperplane 的 Git 版本控制插件进程入口。
+// paperplane-plugin-git 是 LemonPaperplane 的 Git 版本控制插件进程入口。
 package main
 
 import (

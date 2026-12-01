@@ -1,4 +1,4 @@
-// Package git 是 Lemon Paperplane 的 Git 版本控制插件：用系统 git 命令行实现 vcs/call 的全部操作，
+// Package git 是 LemonPaperplane 的 Git 版本控制插件：用系统 git 命令行实现 vcs/call 的全部操作，
 // 并贡献远程、标签、子模块、工作树、Git 设置几个低频界面与若干动作。
 package git
 
